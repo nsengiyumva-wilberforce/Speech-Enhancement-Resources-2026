@@ -65,6 +65,9 @@ Practical implementations and training frameworks:
 6. **DeepXi Framework**  
    https://github.com/anicolson/DeepXi.git
 
+7. **Personalized Speech Enhancement Model**
+   https://github.com/kimsunwiub/PSE_ZeroShot_KD
+
 ---
 
 ## 📊 Evaluation Tools
