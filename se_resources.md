@@ -41,7 +41,8 @@ A curated collection of research papers, code repositories, and evaluation tools
 
 12. **Multitalker Speech Separation With Utterance-Level Permutation Invariant Training of Deep Recurrent Neural Networks**  
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557
-
+13. **SEF-PNet: Speaker Encoder-Free Personalized Speech Enhancement with Local and Global Contexts Aggregation**
+   https://arxiv.org/pdf/2501.11274  
 13. **Lightweight speech enhancement guided target speech extraction in noisy scenarios**  
 [https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557](https://www.sciencedirect.com/science/article/pii/S0885230826000896)
 ---
@@ -71,7 +72,7 @@ Practical implementations and training frameworks:
 7. **Personalized Speech Enhancement Model**  
    https://github.com/kimsunwiub/PSE_ZeroShot_KD
 
-8. **SEF-PNet: Speaker Encoder-Free Personalized Speech Enhancement with Local and Global Contexts Aggregation**
+8. **SEF-PNet: Speaker Encoder-Free Personalized Speech Enhancement with Local and Global Contexts Aggregation**  
    [https://github.com/kimsunwiub/PSE_ZeroShot_KD](https://github.com/isHuangZiling/SEF-PNet)
 
 9. **Permutation Invariant Training of Deep Models for Speaker-Independent Multi-talker Speech Separation.**  
