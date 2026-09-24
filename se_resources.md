@@ -41,6 +41,9 @@ A curated collection of research papers, code repositories, and evaluation tools
 
 12. **Multitalker Speech Separation With Utterance-Level Permutation Invariant Training of Deep Recurrent Neural Networks**  
 https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557
+
+13. **Lightweight speech enhancement guided target speech extraction in noisy scenarios**  
+[https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557](https://www.sciencedirect.com/science/article/pii/S0885230826000896)
 ---
 
 ## 💻 Code Repositories
@@ -72,8 +75,11 @@ Practical implementations and training frameworks:
    [https://github.com/kimsunwiub/PSE_ZeroShot_KD](https://github.com/isHuangZiling/SEF-PNet)
 
 9. **Permutation Invariant Training of Deep Models for Speaker-Independent Multi-talker Speech Separation.**  
-https://github.com/aishoot/LSTM_PIT_Speech_Separation
+https://github.com/aishoot/LSTM_PIT_Speech_Separation  
 https://github.com/fgnt/padertorch/tree/master/padertorch/contrib/examples/source_separation/pit
+
+10. **Lightweight speech enhancement guided target speech extraction in noisy scenarios**
+https://github.com/isHuangZiling/D-LGTSE
 
 
 
