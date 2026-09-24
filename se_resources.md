@@ -39,8 +39,8 @@ A curated collection of research papers, code repositories, and evaluation tools
 11. **Towards Model Compression for Deep Learning Based Speech Enhancement**  
     https://ieeexplore.ieee.org/document/9437977
 
-12. **Robust Speaker Recognition Based on Single-Channel and Multi-Channel Speech Enhancement**
-
+12. **Multitalker Speech Separation With Utterance-Level Permutation Invariant Training of Deep Recurrent Neural Networks**  
+https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557
 ---
 
 ## 💻 Code Repositories
@@ -65,8 +65,17 @@ Practical implementations and training frameworks:
 6. **DeepXi Framework**  
    https://github.com/anicolson/DeepXi.git
 
-7. **Personalized Speech Enhancement Model**
+7. **Personalized Speech Enhancement Model**  
    https://github.com/kimsunwiub/PSE_ZeroShot_KD
+
+8. **SEF-PNet: Speaker Encoder-Free Personalized Speech Enhancement with Local and Global Contexts Aggregation**
+   [https://github.com/kimsunwiub/PSE_ZeroShot_KD](https://github.com/isHuangZiling/SEF-PNet)
+
+9. **Permutation Invariant Training of Deep Models for Speaker-Independent Multi-talker Speech Separation.**  
+https://github.com/aishoot/LSTM_PIT_Speech_Separation
+https://github.com/fgnt/padertorch/tree/master/padertorch/contrib/examples/source_separation/pit
+
+
 
 ---
 
