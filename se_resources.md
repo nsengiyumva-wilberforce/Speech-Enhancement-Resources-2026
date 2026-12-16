@@ -47,6 +47,8 @@ https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557
 [https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=7979557](https://www.sciencedirect.com/science/article/pii/S0885230826000896)
 15. **SAM Audio: Segment Anything in Audio**
     http://arxiv.org/pdf/2512.18099
+16. **SpeakerBeam: Speaker Aware Neural Network for Target Speaker Extraction in Speech Mixtures**
+    [http://arxiv.org/pdf/2512.18099](https://www.fit.vut.cz/research/group/speech/public/publi/2019/zmolikova_IEEEjournal2019_08736286.pdf)
 ---
 
 ## 💻 Code Repositories
